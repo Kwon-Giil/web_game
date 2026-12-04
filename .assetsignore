@@ -1,0 +1,20 @@
+# Keep server-side Worker files out of the public asset set.
+worker.js
+wrangler.jsonc
+
+# Upload the compressed WebAssembly payload instead of the oversized raw file.
+game/build/web/index.wasm
+
+# Godot project source is already packaged in the web export.
+game/.asset_sources/
+game/assets/
+game/ASSET_CANDIDATES.md
+game/export_presets.cfg
+game/main.gd
+game/main.gd.uid
+game/main.tscn
+game/project.godot
+game/README.md
+game/run_web.bat
+game/build/web/*.import
+game/build/web/.nojekyll
